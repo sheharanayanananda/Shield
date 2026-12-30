@@ -1,0 +1,48 @@
+/* Shield — Personal Theme Overrides (Light & Dark) */
+
+:root {
+    --accent-surface-1: #4f46e5;
+    --accent-surface-2: #6366f1;
+    --accent-ink-1: #ffffff;
+    --checkbox-checked-ink: #4f46e5;
+    --button-preferred-surface: #4f46e5;
+    --button-preferred-surface-hover: #4338ca;
+    --button-preferred-ink: #ffffff;
+    --shield-power-on: #4f46e5;
+    --shield-power-on-glow: rgba(79, 70, 229, 0.22);
+    --shield-power-off: #94a3b8;
+    --shield-power-off-glow: rgba(148, 163, 184, 0.16);
+    --shield-badge-bg: rgba(79, 70, 229, 0.12);
+    --shield-badge-ink: #4338ca;
+    --shield-radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --accent-surface-1: #818cf8;
+        --accent-surface-2: #6366f1;
+        --accent-ink-1: #0f172a;
+        --checkbox-checked-ink: #818cf8;
+        --button-preferred-surface: #6366f1;
+        --button-preferred-surface-hover: #818cf8;
+        --button-preferred-ink: #ffffff;
+        --shield-power-on: #818cf8;
+        --shield-power-on-glow: rgba(129, 140, 248, 0.25);
+        --shield-power-off: #64748b;
+        --shield-power-off-glow: rgba(100, 116, 139, 0.18);
+        --shield-badge-bg: rgba(129, 140, 248, 0.16);
+        --shield-badge-ink: #c7d2fe;
+    }
+}
+
+button,
+input[type="search"],
+input[type="url"],
+select {
+    border-radius: 8px;
+}
+
+#dashboard-nav .logo img {
+    height: 26px;
+    width: 26px;
+}

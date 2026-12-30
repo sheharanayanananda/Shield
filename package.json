@@ -1,0 +1,28 @@
+{
+  "name": "shield",
+  "version": "1.0.0",
+  "description": "Shield - a standalone Chromium MV3 ad blocker forked from uBlock Origin",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "build:fast": "node scripts/build.mjs --fast",
+    "build:update": "node scripts/build.mjs --update",
+    "lint": "eslint --no-warn-ignored \"extension/js/**/*.js\" \"extension/**/*.json\" \"scripts/*.{js,mjs}\"",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "author": "Personal (forked from uBlock Origin by Raymond Hill)",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=22",
+    "npm": ">=11"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^1.2.4",
+    "@eslint/js": "^9.17.0",
+    "@eslint/json": "^0.13.1",
+    "eslint": "^9.34.0",
+    "eslint-formatter-compact": "^8.40.0",
+    "globals": "^15.14.0"
+  }
+}

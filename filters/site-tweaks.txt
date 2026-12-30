@@ -1,0 +1,26 @@
+! Title: Shield – Site Tweaks
+! Description: Curated site-specific cleanup rules (toggleable in Dashboard -> Filter lists).
+! Syntax: Standard uBlock Origin cosmetic & network filter syntax.
+
+! --- YouTube: Cleaner Viewing ---
+! Hide YouTube promo banners, survey cards, and "Why this ad" / member upsells
+youtube.com##ytd-mealbar-promo-renderer
+youtube.com##ytd-banner-promo-renderer
+youtube.com##ytd-statement-banner-renderer
+youtube.com##ytd-in-feed-ad-layout-renderer
+youtube.com##ytd-ad-slot-renderer
+youtube.com##tp-yt-paper-dialog:has(yt-mealbar-promo-renderer)
+! Uncomment below if you also want to hide YouTube Shorts shelves:
+! youtube.com##ytd-rich-shelf-renderer[is-shorts]
+! youtube.com##ytd-reel-shelf-renderer
+
+! --- Reddit: Cleaner Feed ---
+! Hide promoted posts & "Open in app" / login nags
+reddit.com##shreddit-ad-post
+reddit.com##shreddit-comments-page-ad
+reddit.com##.promotedlink
+reddit.com##xpromo-app-selector
+
+! --- X / Twitter: Cleaner Feed ---
+x.com##[data-testid="placementTracking"]
+twitter.com##[data-testid="placementTracking"]

@@ -1,0 +1,16 @@
+! Title: Shield – Personal Filters
+! Description: Your custom network rules, allowlists, and global cosmetic filters.
+! Syntax: Standard uBlock Origin filter syntax. Rebuild with ./personal-build.sh after editing.
+
+! --- Custom Network Blocks (add domains to block below) ---
+! Example: ||ads.example.com^
+||doubleclick.net^$third-party
+||pagead2.googlesyndication.com^$third-party
+
+! --- Custom Allowlists (unbreak specific sites if needed) ---
+! Example: @@||example.com^$document
+
+! --- Global Annoyance Cleanup ---
+! Hide generic "open in app" / sticky promo bars
+##.smartbanner
+##.smart-app-banner
